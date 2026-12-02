@@ -1,12 +1,12 @@
 {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Read manga in your terminal",
     "homepage": "https://github.com/OseSem/hon",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OseSem/hon/releases/download/v0.1.0/hon-x86_64-pc-windows-msvc.zip",
-            "hash": "08a3d9cedd540eedc5b552bcbfd4d60cf587cbf08c5ec01249723b6bcfba1926"
+            "url": "https://github.com/OseSem/hon/releases/download/v0.2.0/hon-x86_64-pc-windows-msvc.zip",
+            "hash": "f89b87a229cbd400c6d1451c65cca3869b2eb34de1fd860efde4177b2d621889"
         }
     },
     "bin": "hon.exe",
